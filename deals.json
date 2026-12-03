@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:53:33",
+ "generated_at": "2026-12-03T09:30:04",
  "count": 30,
  "deals": [
   {
@@ -113,20 +113,6 @@
    "kurzbeschreibung": "Zweifamilienhaus, Haupt- und Nebengebäude, Grundstücksgröße 81 qm, Wohnfläche 93 qm, keine Garage, Baujahr vermutlich um 1900, Sanierungs- und Unterhaltungsstau, kein Energieausweis, keine Baulasten, Denkmalschutz",
    "title": "Zweifamilienhaus : Hermannseck 4, 61194 Niddatal, Bönstadt",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55124&land_abk=he"
-  },
-  {
-   "eur_sqm": 432,
-   "yield": 38.9,
-   "price": 130000,
-   "sqm": 301.0,
-   "district": "Objekt",
-   "source": "ZVG",
-   "preisart": "zvg",
-   "baujahr": null,
-   "zustand": "modernisiert",
-   "kurzbeschreibung": "lfd. Nr. 1, Gemarkung Korbach, Flur 7, Flurstück 31/15, Gebäude- und Freifläche, Sandweg 12, 301 qm",
-   "title": "Doppelhaushälfte, älteres Baujahr, steht leer, nur teilweise",
-   "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55682&land_abk=he"
   },
   {
    "eur_sqm": 553,
@@ -421,6 +407,20 @@
    "kurzbeschreibung": "Kontoverbindung für die Überweisung der Sicherheitsleistung: Gerichtskasse Frankfurt am Main: Landesbank Hessen-Thüringen, IBAN: DE73 5005 0000 0001 0060 30, BIC: HELADEFFXXX, unter Angabe des Kassenzeichens: 022681801072.",
    "title": "Einfamilienhaus : Frankfurter Str. 5, 5 A, 5 B, 65479 Raunhe",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55476&land_abk=he"
+  },
+  {
+   "eur_sqm": 1000,
+   "yield": 15.6,
+   "price": 175000,
+   "sqm": 175.0,
+   "district": "Frankfurt (unspez.)",
+   "source": "ImmoScout24 (Mail)",
+   "preisart": "festpreis",
+   "baujahr": null,
+   "zustand": null,
+   "kurzbeschreibung": null,
+   "title": "bezugsfreies Einfamilienhaus im Frankfurter Einzugsgebiet",
+   "url": "https://www.immobilienscout24.de/expose/172482282"
   }
  ]
 }
