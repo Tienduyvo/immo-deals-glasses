@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:35:33",
+ "generated_at": "2026-12-03T07:53:33",
  "count": 30,
  "deals": [
   {
@@ -29,6 +29,20 @@
    "kurzbeschreibung": "[ZV] Sonstiges : Hinter den Dorfgärten, 64291 Darmstadt, Arheilgen",
    "title": "Sonstiges : Hinter den Dorfgärten, 64291 Darmstadt, Arheilge",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55486&land_abk=he"
+  },
+  {
+   "eur_sqm": 70,
+   "yield": 240.91,
+   "price": 103000,
+   "sqm": 1477.0,
+   "district": "",
+   "source": "ZVG",
+   "preisart": "zvg",
+   "baujahr": null,
+   "zustand": null,
+   "kurzbeschreibung": null,
+   "title": "Zweifamilienhaus, Baujahr ca. 1920, unterkellert, Zentralhei",
+   "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55686&land_abk=he"
   },
   {
    "eur_sqm": 110,
@@ -105,14 +119,14 @@
    "yield": 38.9,
    "price": 130000,
    "sqm": 301.0,
-   "district": "",
+   "district": "Objekt",
    "source": "ZVG",
    "preisart": "zvg",
    "baujahr": null,
-   "zustand": null,
-   "kurzbeschreibung": "[ZV] Doppelhaushälfte, älteres Baujahr, steht leer, nur teilweise modernisiert, Fenster und Heizung (Brennwert Gastherme mit Warmwasserspeicher 200 l) erne",
+   "zustand": "modernisiert",
+   "kurzbeschreibung": "lfd. Nr. 1, Gemarkung Korbach, Flur 7, Flurstück 31/15, Gebäude- und Freifläche, Sandweg 12, 301 qm",
    "title": "Doppelhaushälfte, älteres Baujahr, steht leer, nur teilweise",
-   "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55063&land_abk=he"
+   "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55682&land_abk=he"
   },
   {
    "eur_sqm": 553,
@@ -407,20 +421,6 @@
    "kurzbeschreibung": "Kontoverbindung für die Überweisung der Sicherheitsleistung: Gerichtskasse Frankfurt am Main: Landesbank Hessen-Thüringen, IBAN: DE73 5005 0000 0001 0060 30, BIC: HELADEFFXXX, unter Angabe des Kassenzeichens: 022681801072.",
    "title": "Einfamilienhaus : Frankfurter Str. 5, 5 A, 5 B, 65479 Raunhe",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55476&land_abk=he"
-  },
-  {
-   "eur_sqm": 1000,
-   "yield": 15.6,
-   "price": 175000,
-   "sqm": 175.0,
-   "district": "Frankfurt (unspez.)",
-   "source": "ImmoScout24 (Mail)",
-   "preisart": "festpreis",
-   "baujahr": null,
-   "zustand": null,
-   "kurzbeschreibung": null,
-   "title": "bezugsfreies Einfamilienhaus im Frankfurter Einzugsgebiet",
-   "url": "https://www.immobilienscout24.de/expose/172482282"
   }
  ]
 }
