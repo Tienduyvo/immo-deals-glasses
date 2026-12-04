@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:27:07",
+ "generated_at": "2026-12-04T07:55:20",
  "count": 30,
  "deals": [
   {
@@ -35,12 +35,12 @@
    "yield": 240.91,
    "price": 103000,
    "sqm": 1477.0,
-   "district": "",
+   "district": "Diemelstadt",
    "source": "ZVG",
    "preisart": "zvg",
    "baujahr": null,
    "zustand": null,
-   "kurzbeschreibung": null,
+   "kurzbeschreibung": "lfd. Nr. 1, Gemarkung Rhoden, Flur 1, Flurstück 156, Gebäude- und Freifläche, Landstraße 68, 1477 m²",
    "title": "Zweifamilienhaus, Baujahr ca. 1920, unterkellert, Zentralhei",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55686&land_abk=he"
   },
