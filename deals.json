@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:39:01",
+ "generated_at": "2026-12-19T07:56:46",
  "count": 30,
  "deals": [
   {
@@ -91,12 +91,12 @@
    "yield": 81.15,
    "price": 67900,
    "sqm": 328.0,
-   "district": "Frankfurt am Main Frankfurt",
+   "district": "Frankfurt am Main",
    "source": "ZVG",
    "preisart": "zvg",
    "baujahr": null,
    "zustand": null,
-   "kurzbeschreibung": null,
+   "kurzbeschreibung": "[ZV] land- und forstwirtschaftlich genutztes Grundstück : Zeilsheimer Weg, 65931 Frankfurt am Main",
    "title": "land- und forstwirtschaftlich genutztes Grundstück : Zeilshe",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55756&land_abk=he"
   },
@@ -239,6 +239,20 @@
    "kurzbeschreibung": null,
    "title": "Zweifamilienhaus mit Scheune & zusätzlichem Baupotenzial in ",
    "url": "https://www.immobilienscout24.de/expose/171850480"
+  },
+  {
+   "eur_sqm": 891,
+   "yield": 18.85,
+   "price": 110500,
+   "sqm": 124.0,
+   "district": "Limburg",
+   "source": "ZVG",
+   "preisart": "zvg",
+   "baujahr": null,
+   "zustand": null,
+   "kurzbeschreibung": null,
+   "title": "Einfamilienhaus, mit Erweiterung durch Anbau : Limburger Str",
+   "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55766&land_abk=he"
   },
   {
    "eur_sqm": 909,
@@ -407,20 +421,6 @@
    "kurzbeschreibung": "Kontoverbindung für die Überweisung der Sicherheitsleistung: Gerichtskasse Frankfurt am Main: Landesbank Hessen-Thüringen, IBAN: DE73 5005 0000 0001 0060 30, BIC: HELADEFFXXX, unter Angabe des Kassenzeichens: 022681801072.",
    "title": "Einfamilienhaus : Frankfurter Str. 5, 5 A, 5 B, 65479 Raunhe",
    "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55476&land_abk=he"
-  },
-  {
-   "eur_sqm": 1000,
-   "yield": 15.6,
-   "price": 175000,
-   "sqm": 175.0,
-   "district": "Frankfurt (unspez.)",
-   "source": "ImmoScout24 (Mail)",
-   "preisart": "festpreis",
-   "baujahr": null,
-   "zustand": null,
-   "kurzbeschreibung": null,
-   "title": "bezugsfreies Einfamilienhaus im Frankfurter Einzugsgebiet",
-   "url": "https://www.immobilienscout24.de/expose/172482282"
   }
  ]
 }
