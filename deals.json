@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:40:35",
+ "generated_at": "2026-12-23T07:59:26",
  "count": 30,
  "deals": [
   {
@@ -169,6 +169,20 @@
    "kurzbeschreibung": null,
    "title": "Charmantes Fachwerkhaus mit Geschichte – Ihr individuelles W",
    "url": "https://www.immobilienscout24.de/expose/170456353"
+  },
+  {
+   "eur_sqm": 829,
+   "yield": 20.27,
+   "price": 595000,
+   "sqm": 718.0,
+   "district": "Mühlh",
+   "source": "ohne-makler",
+   "preisart": "festpreis",
+   "baujahr": 1972,
+   "zustand": "Neubau",
+   "kurzbeschreibung": "Energieausweis Energieauswe­is: Bedarfsausweis Endenergiebe­darf: 212,59 kWh/(m²·a) Energieeffizienz­klasse: G Energieträger: Erdgas Baujahr Gebäude laut Energieausweis: 1972 Baujahr Wärmeerzeuger: 2024 Energieausweis gültig bis: 01.03.2036 Verkauf und Besichtigung Kaufpreis: 595.000 € Privatverkauf – keine Maklerprovision!",
+   "title": "Gepflegtes Einfamilienhaus auf 718 m² – Modernisiert, Ausbau",
+   "url": "https://www.ohne-makler.net/immobilie/507140/"
   },
   {
    "eur_sqm": 851,
@@ -407,20 +421,6 @@
    "kurzbeschreibung": null,
    "title": "Modernisiertes Mehrgenerationen-Anwesen mit großzü...",
    "url": "https://click.by.immowelt.de/?qs=ABB7InYiOjEsImQiOjUwMjB9ADMAAAAAAQDGssHZPXRh8QKhAlWd5bm78YNTH7shO1vI1noGBiFbGy5BBTfpEB1MYG33-LWxx-W1rPxekVWHNThMfCZjjW3baf-a0bkWm1I6nrfHd5QM-6J15Q"
-  },
-  {
-   "eur_sqm": 993,
-   "yield": 16.93,
-   "price": 265000,
-   "sqm": 267.0,
-   "district": "Raunheim",
-   "source": "ZVG",
-   "preisart": "zvg",
-   "baujahr": null,
-   "zustand": null,
-   "kurzbeschreibung": "Kontoverbindung für die Überweisung der Sicherheitsleistung: Gerichtskasse Frankfurt am Main: Landesbank Hessen-Thüringen, IBAN: DE73 5005 0000 0001 0060 30, BIC: HELADEFFXXX, unter Angabe des Kassenzeichens: 022681801072.",
-   "title": "Einfamilienhaus : Frankfurter Str. 5, 5 A, 5 B, 65479 Raunhe",
-   "url": "https://www.zvg-portal.de/index.php?button=showZvg&zvg_id=55476&land_abk=he"
   }
  ]
 }
